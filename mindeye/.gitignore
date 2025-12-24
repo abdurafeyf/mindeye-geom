@@ -1,0 +1,35 @@
+conf/bashrc_mindeye
+mindeye.ipynb
+BidsDir/
+.Rhistory
+3t/
+rt_all_data/
+mindeye/.Rhistory
+.ipynb_checkpoints/
+conf/config.json
+.venv
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+*.egg-info/
+*.egg
+.installed.cfg
+MANIFEST
+wheels/
+node_modules/
+package-lock.json
+
+# MacOS stuff
+.DS_Store
+.vscode
